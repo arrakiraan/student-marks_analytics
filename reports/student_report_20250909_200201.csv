@@ -1,0 +1,7 @@
+student_id,Student,Age,Class,Subjects,Average,Highest,Lowest,Count
+1,kirankumar,35,pg,"English, Telugu, English",94.0,100.0,90.0,3
+2,sowjanya,30,pg,"English, English",91.0,92.0,90.0,2
+3,Krishnasai Goud,24,pg,"Math, Telugu, English",93.33,95.0,90.0,3
+4,Hemasatyanand Goud,25,pg,"English, Math, Telugu",91.67,95.0,90.0,3
+5,Bingi Varun,26,pg,"Math, Telugu, English",90.0,90.0,90.0,3
+6,KiranKumar,35,pg,"Maths, English, Telugu",100.0,100.0,100.0,3
